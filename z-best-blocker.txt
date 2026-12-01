@@ -495,6 +495,7 @@ cbssports.com##header[id="GlobalSubnav"]
 cbssports.com##img[class="Logo--grey"][alt*="Golazo"]
 cbssports.com##img[class="Logo--grey"][alt*="HQ"]
 cbssports.com##section.Article-rail
+cbssports.com###skybox-wrapper
 clutchpoints.com###EMAIL
 clutchpoints.com###taboola-below-article-thumbnails
 clutchpoints.com###vuukle-comments
