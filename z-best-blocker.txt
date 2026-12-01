@@ -1,7 +1,7 @@
 [z-best-blocker]
 ! Homepage: https://raw.githubusercontent.com/radiochild577/iOSAdBlock/refs/heads/master/z-best-blocker.txt
 ! Title: z-best-blocker
-! Version: 2026.12.01.1
+! Version: 2026.12.01.2
 
 ! === GLOBAL RULES ===
 div[class$="ad-container"]
@@ -499,6 +499,7 @@ cbssports.com##.skybox-wrapper
 cbssports.com###skybox-wrapper
 cbssports.com###skybox-top-wrapper
 cbssports.com###cbsi_skyboxSpacer
+cbssports.com##html:style(--global-nav-v2-offset: 0px !important)
 clutchpoints.com###EMAIL
 clutchpoints.com###taboola-below-article-thumbnails
 clutchpoints.com###vuukle-comments
