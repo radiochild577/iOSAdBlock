@@ -1,7 +1,7 @@
 [z-best-blocker]
 ! Homepage: https://raw.githubusercontent.com/radiochild577/iOSAdBlock/refs/heads/master/z-best-blocker.txt
 ! Title: z-best-blocker
-! Version: 2026.12.04
+! Version: 2026.12.04.1
 
 ! === GLOBAL RULES ===
 div[class$="ad-container"]
@@ -1149,6 +1149,7 @@ on3.com##div[class$="newsletter"]
 on3.com##aside[aria-labelledby="preferred-source-card-heading"]
 on3.com##footer div[class$="menu"] > :not(div[class$="logo"])
 on3.com##footer div[class$="container"]
+on3.com##div[class$="_tocCell"]:has(div[data-ui="offer-template"])
 outkick.com##.adhesion-ad
 outkick.com##.author-byline
 outkick.com##.author-dek
