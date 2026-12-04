@@ -1,7 +1,7 @@
 [z-best-blocker]
 ! Homepage: https://raw.githubusercontent.com/radiochild577/iOSAdBlock/refs/heads/master/z-best-blocker.txt
 ! Title: z-best-blocker
-! Version: 2026.12.04.1
+! Version: 2026.12.04.2
 
 ! === GLOBAL RULES ===
 div[class$="ad-container"]
@@ -1122,6 +1122,7 @@ on3.com##div[class$="inlineVideoPlayer"]
 on3.com##div[data-ui="ad"]
 on3.com##div[class^="Polymarket"]
 on3.com##div[class^="NetworkFooter"][class$="menu"] > :not(div[class^="NetworkFooter"][class$="logo"])
+on3.com##div[class^="NetworkFooter"]:not(div[class$="logo"])
 on3.com##div[class^="NetworkFooter"][class$="container"]
 on3.com##button[aria-label="Like this story"]
 on3.com##span[class$="Share"]
@@ -1139,7 +1140,6 @@ on3.com##div[class^="PolymarketOdds"]
 on3.com##section[aria-label^="More articles"]
 on3.com##section[aria-label^="Keep scrolling"]
 on3.com##section[aria-label="More On3 News"]
-on3.com##footer > div[class^="NetworkFooter"] > div[class^="NetworkFooter"] > on3.com##div[class^="NetworkFooter"]:not(div[class$="logo"])
 on3.com##header > div[class$="secondaryNeutral"]:has(>div[class$="switcherRow"])
 on3.com##iframe[class^="ScoreStripEmbed"]
 on3.com##div[class^="RightRailAd"]
@@ -1613,7 +1613,7 @@ tdalabamamag.com###mvp-prev-next-wrap
 tdalabamamag.com##div:has(>div>iframe[title*="ad"])
 tdalabamamag.com##iframe[title*="ad"]
 tdalabamamag.com##div[id^="cls-video-container"]
-tdalabamamag.com##dialog.raptive-content-terms-modal ~ div:has(>div>iframe[title="3rd party ad content"]
+tdalabamamag.com##dialog.raptive-content-terms-modal ~ div:has(>div>iframe[title="3rd party ad content"])
 tdalabamamag.com###mvp-post-trend-wrap
 tdalabamamag.com##.mvp-post-trend-down
 tdalabamamag.com##.mvp-fly-top
