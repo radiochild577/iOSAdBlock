@@ -1,7 +1,7 @@
 [z-best-blocker]
 ! Homepage: https://raw.githubusercontent.com/radiochild577/iOSAdBlock/refs/heads/master/z-best-blocker.txt
 ! Title: z-best-blocker
-! Version: 2026.12.04.2
+! Version: 2026.12.04.3
 
 ! === GLOBAL RULES ===
 div[class$="ad-container"]
@@ -1008,6 +1008,7 @@ nytimes.com##footer[role="contentinfo"]
 nytimes.com##section[aria-labelledby="trending-"]
 nytimes.com##p#article-summary ~ div:has(audio)
 nytimes.com##div[class^="MultiRecircMenu"]
+on3.com###bpc_archive
 on3.com###h-not-a-member-alabama-fans-join-bol-today
 on3.com###jwplayerSpacing
 on3.com###mpu_top
@@ -1032,39 +1033,57 @@ on3.com##.leader
 on3.com##.linklist
 on3.com##.more-link
 on3.com##.related-ad
-on3.com##.relatedBlock
 on3.com##.related-Block
+on3.com##.relatedBlock
 on3.com##.social
 on3.com##.tp-iframe-wrapper.tp-active
 on3.com##.uix_fabBar
 on3.com##[class^="AlternateArticle_article"]::after
 on3.com##[class^="ExcoPlayer_container"]
 on3.com##[class^="ShareIcons_iconContainer"]
+on3.com##a[class^="AdFreeCta"]
+on3.com##a[class^="Article_fsTwitterPill"]
 on3.com##a[class^="Article_seperatorbar"]
 on3.com##a[class^="Article_twitter"]
 on3.com##a[href*="/join/"]
 on3.com##article[class^="Article_article"]::after
+on3.com##aside[aria-labelledby="preferred-source-card-heading"]
 on3.com##button > span[class^="ShareIcons_readInApp"]
+on3.com##button[aria-label="Like this story"]
 on3.com##button[class*="ShareIcons"]
 on3.com##div:has(> p > a[href^="https://prizepicks"])
 on3.com##div[class$="-ad-block"]
+on3.com##div[class$="_tocCell"]:has(div[data-ui="offer-template"])
+on3.com##div[class$="adSlot"]
+on3.com##div[class$="commentBlock"]
+on3.com##div[class$="inlineVideoPlayer"]
+on3.com##div[class$="recruitsPromoDesktop"]
+on3.com##div[class$="Share"]
+on3.com##div[class$="widget"]:has(>iframe[title^="Polymarket"])
 on3.com##div[class*="_socialLinksContainer"]
+on3.com##div[class="wp-block-my-plugin-prizepicks-ad-block"]
 on3.com##div[class^="Article"] > p:has(> strong > a[href*="newsletter"])
 on3.com##div[class^="Article_commentBlock"]
+on3.com##div[class^="Article_fsShare"]:has(>button[aria-label="Share article"])
 on3.com##div[class^="Article_header__"] div[class^="Article_shareBlock__"]
 on3.com##div[class^="Article_innerstyles_"] div[class^="ConnatixPlayer_container_"]
 on3.com##div[class^="Article_trending_"]:has(> section[class^="TopHeadlines"])
 on3.com##div[class^="ArticleBarrierWrapper_blocker"]
+on3.com##div[class^="ArticleLikeBar"]
+on3.com##div[class^="ArticleShell-module-scss-module"] > div[class^="ArticleShell-module-scss-module"]
+on3.com##div[class^="ArticleShell_tocCell__"]
 on3.com##div[class^="ArticleWrapper_articleWrapper"] > section > div[class^="Feed_articlesContainer"]
 on3.com##div[class^="ArticleWrapper_promo"]
 on3.com##div[class^="ArticleWrapper_trendingWrapper_"]
 on3.com##div[class^="Base_secondary_"]
 on3.com##div[class^="ConnatixPlayer_"]:has(> cnx)
+on3.com##div[class^="ExcoPlayer_container"]:has(div[style*="fixed"])
 on3.com##div[class^="HalfOff"]
 on3.com##div[class^="MobileMPU_ad"]
 on3.com##div[class^="MPU_ad"]
+on3.com##div[class^="NetworkFooter"][class$="container"]
+on3.com##div[class^="NetworkFooter"][class$="menu"] > :not(div[class^="NetworkFooter"][class$="logo"])
 on3.com##div[class^="NetworkFooter_aboutSection"]
-on3.com##div[class^="NetworkFooter_container"]
 on3.com##div[class^="NetworkFooter_inner__"] div[class^="NetworkFooter_copyright__"]
 on3.com##div[class^="NetworkFooter_menu_"] > div[class^="NetworkFooter_"]:not(div[class^="NetworkFooter_logo_"])
 on3.com##div[class^="NetworkFooter_menu__"] div[class^="NetworkFooter_badges__"]
@@ -1073,22 +1092,34 @@ on3.com##div[class^="NetworkFooter_social"]
 on3.com##div[class^="NetworkFooter_spiny"]
 on3.com##div[class^="NetworkFooter_supprtSection"]
 on3.com##div[class^="On3PlusRivalsBarrier"]
+on3.com##div[class^="On3PlusRivalsTOC-module"]
 on3.com##div[class^="PageWrapper_adhesion"]
 on3.com##div[class^="PianoPromo"]
+on3.com##div[class^="Polymarket"]
+on3.com##div[class^="PolymarketOdds"]
 on3.com##div[class^="RelatedArticlesList_container"]
+on3.com##div[class^="RightRailAd"]
 on3.com##div[class^="ShareIcons_container"]
 on3.com##div[class^="SignUp"]
 on3.com##div[class^="SocialCallout_socialCalloutWrapper"]
+on3.com##div[class^="TopOfContent-module"]
+on3.com##div[class^="TopOfContent-module"]:has(>div[class^="On3PlusRivalsTOC-module"])
 on3.com##div[class^="uix_sidebar"] > #forumsContent
-on3.com##div[class="wp-block-my-plugin-prizepicks-ad-block"]
 on3.com##div[data-article="true"]:not(:first-of-type) > article[class*="Article_scrollArticle"]
 on3.com##div[data-article="true"]:not(:first-of-type) > article[class^="Article_article"]
+on3.com##div[data-scroll-state="hidden"]
+on3.com##div[data-ui="ad"]
 on3.com##div[id^="id_"] .cnx-playspace-footer
 on3.com##div[id^="mobile_adhesion"]
 on3.com##div[id^="mobile_mpu_"]
+on3.com##footer > div[class^="NetworkFooter"] > div[class^="NetworkFooter"] > div[class^="NetworkFooter"]:not(div[class$="logo"])
+on3.com##footer div[class$="container"]
+on3.com##footer div[class$="menu"] > :not(div[class$="logo"])
+on3.com##footer div[class^="NetworkFooter_container"]
 on3.com##h2[id*="not-a-member"]
 on3.com##h2[id*="not-a-member"] ~ p
-on3.com##div[class^="ExcoPlayer_container"]:has(div[style*="fixed"])
+on3.com##header > div[class$="secondaryNeutral"]:has(>div[class$="switcherRow"])
+on3.com##iframe[class^="ScoreStripEmbed"]
 on3.com##link[rel="preload"][href^="/_next/"]
 on3.com##mula-smartscroll
 on3.com##nav[class^="TrendingMenu_block"]
@@ -1100,56 +1131,17 @@ on3.com##p[class^="NetworkFooter_copyright"]
 on3.com##script[data-admiral="true"]
 on3.com##script[id="__NEXT_DATA__"]
 on3.com##script[src^="aid="]
-on3.com##section[class^="SideModuleWrapper_moduleContainer"]
-on3.com##footer div[class^="NetworkFooter_container"]
-on3.com###bpc_archive
-on3.com##span:has(>a[href^="https://x.com/"])
-on3.com##div[data-scroll-state="hidden"]
-on3.com##+js(aeld, scroll)
-on3.com##+js(aeld, wheel)
-on3.com##+js(aeld, touchmove)
-on3.com##+js(aeld, resize)
-on3.com##div[class^="ArticleShell_tocCell__"]
-on3.com##div[class^="Article_fsShare"]:has(>button[aria-label="Share article"])
-on3.com##span[class^="Article_likeProof"]
-on3.com##a[class^="Article_fsTwitterPill"]
-on3.com##section[class^="ReadNextGrid"]
-on3.com##section[class^="TrailingHeadlines"]
-on3.com##div[class^="ArticleLikeBar"]
-on3.com##section[class^="KeepScrolling"]
-on3.com##a[class^="AdFreeCta"]
-on3.com##div[class$="inlineVideoPlayer"]
-on3.com##div[data-ui="ad"]
-on3.com##div[class^="Polymarket"]
-on3.com##div[class^="NetworkFooter"][class$="menu"] > :not(div[class^="NetworkFooter"][class$="logo"])
-on3.com##div[class^="NetworkFooter"]:not(div[class$="logo"])
-on3.com##div[class^="NetworkFooter"][class$="container"]
-on3.com##button[aria-label="Like this story"]
-on3.com##span[class$="Share"]
-on3.com##div[class^="ArticleShell-module-scss-module"] > div[class^="ArticleShell-module-scss-module"]
-on3.com##div[class$="commentBlock"]
-on3.com##[class*="__restrict"]
-on3.com###blocker
-on3.com##[class*="Barrier"][class*="__block"]
-on3.com##[class*="BarrierWrapper"][class*="__blocker"]
-on3.com##div[class^="TopOfContent-module"]:has(>div[class^="On3PlusRivalsTOC-module"])
-on3.com##div[class^="On3PlusRivalsTOC-module"]
-on3.com##div[class^="TopOfContent-module"]
-on3.com##div[class$="Share"]
-on3.com##div[class^="PolymarketOdds"]
-on3.com##section[aria-label^="More articles"]
-on3.com##section[aria-label^="Keep scrolling"]
 on3.com##section[aria-label="More On3 News"]
-on3.com##header > div[class$="secondaryNeutral"]:has(>div[class$="switcherRow"])
-on3.com##iframe[class^="ScoreStripEmbed"]
-on3.com##div[class^="RightRailAd"]
-on3.com##div[class$="adSlot"]
-on3.com##div[class$="recruitsPromoDesktop"]
-on3.com##div[class$="newsletter"]
-on3.com##aside[aria-labelledby="preferred-source-card-heading"]
-on3.com##footer div[class$="menu"] > :not(div[class$="logo"])
-on3.com##footer div[class$="container"]
-on3.com##div[class$="_tocCell"]:has(div[data-ui="offer-template"])
+on3.com##section[aria-label^="Keep scrolling"]
+on3.com##section[aria-label^="More articles"]
+on3.com##section[class$="trailing"]:has(article[class$="card"])
+on3.com##section[class^="KeepScrolling"]
+on3.com##section[class^="ReadNextGrid"]
+on3.com##section[class^="SideModuleWrapper_moduleContainer"]
+on3.com##section[class^="TrailingHeadlines"]
+on3.com##span:has(>a[href^="https://x.com/"])
+on3.com##span[class$="Share"]
+on3.com##span[class^="Article_likeProof"]
 outkick.com##.adhesion-ad
 outkick.com##.author-byline
 outkick.com##.author-dek
