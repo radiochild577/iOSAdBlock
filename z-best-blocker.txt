@@ -1,7 +1,7 @@
 [z-best-blocker]
 ! Homepage: https://raw.githubusercontent.com/radiochild577/iOSAdBlock/refs/heads/master/z-best-blocker.txt
 ! Title: z-best-blocker
-! Version: 2026.12.07
+! Version: 2026.12.07.1
 
 ! === GLOBAL RULES ===
 div[class$="ad-container"]
@@ -64,7 +64,7 @@ div[style^="display:initial"][style*="visibility:initial"]
 247sports.com##.footer-social-list
 247sports.com##.footer-text
 247sports.com##.grecaptcha-badge
-247sports.com##.headline-aside-video
+247sports.com##.headline-aside-
 247sports.com##.in-article-comments
 247sports.com##.in-content-ad
 247sports.com##.insearch1.IL_BASE
@@ -100,6 +100,7 @@ div[style^="display:initial"][style*="visibility:initial"]
 247sports.com##html .nimda
 ! 247sports.com##p > strong:is(:last-child)
 247sports.com##p > strong:not(:first-child):not(:has(>a)):is(:last-child)
+247sports.com##section.article-body > :first-child:is(.embedVideo)
 abc3340.com##div[class*="storyTopAdContainer"]
 abc3340.com##div[class^="StoryControls"]
 abc3340.com##div[class^="TopicsBar"]
