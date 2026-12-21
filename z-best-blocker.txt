@@ -1,7 +1,7 @@
 [z-best-blocker]
 ! Homepage: https://raw.githubusercontent.com/radiochild577/iOSAdBlock/refs/heads/master/z-best-blocker.txt
 ! Title: z-best-blocker
-! Version: 2026.12.07.1
+! Version: 2026.12.21
 
 ! === GLOBAL RULES ===
 div[class$="ad-container"]
@@ -544,6 +544,14 @@ coinjournal.com##aside
 coinjournal.com##div.footer-disclaimer__content
 coinjournal.com##div.footer-top
 coinjournal.com##div.js-load-more-articles
+collegefootballnetwork.com##.primis-container
+collegefootballnetwork.com##.td-a-rec-id-custom-spot
+collegefootballnetwork.com##.cfb-cta-banner
+collegefootballnetwork.com##article .tdc-zone .tdc-row:last-child:has(>#content-mobile .wpb_wrapper .td-next-prev-wrap)
+collegefootballnetwork.com##.td-footer-template-wrap
+collegefootballnetwork.com##.tdb_single_author
+collegefootballnetwork.com##article #cfn-article .td-post-content .tdb-block-inner > p:has(>em):last-child
+collegefootballnetwork.com##article #cfn-article .td-post-content .tdb-block-inner > p:has(>a[href^="https://collegefootballnetwork.com/"]:first-child)
 cultofmac.com###center-modal-popup
 cultofmac.com##.center-modal-popup
 cultofmac.com##a.subscribe-popup-trigger
