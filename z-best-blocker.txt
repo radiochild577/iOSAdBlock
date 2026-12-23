@@ -1,7 +1,7 @@
 [z-best-blocker]
 ! Homepage: https://raw.githubusercontent.com/radiochild577/iOSAdBlock/refs/heads/master/z-best-blocker.txt
 ! Title: z-best-blocker
-! Version: 2026.12.21.1
+! Version: 2026.12.23
 
 ! === GLOBAL RULES ===
 div[class$="ad-container"]
@@ -1262,6 +1262,8 @@ pewterreport.com##div[class^="adthrive-"] ~ div[class^="img_"]
 pewterreport.com##div[class^="fusion-social"]
 pewterreport.com##div[class^="gbbbldx"]
 pewterreport.com##div[data-google-query-id]
+qbdimes.io###fixed_container_bottom
+qbdimes.io###adhesion_mobile_wrapper
 reuters.com##a[data-testid="nav-subscribe-link"]
 reuters.com##div[class^="article-module__read-next"]
 reuters.com##div[class^="regular-article-layout-module__related"]
